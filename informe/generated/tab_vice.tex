@@ -1,0 +1,14 @@
+\begin{tabular}{lccccc}
+\toprule
+Agente & Turnos & Cambios & Pánico & Inútil & Min/sem. \\
+\midrule
+BC (imitación) & 9.5 & 0.014 & 0.000 & 0.014 & 1.4 \\
+PPO-Transformer & 9.6 & 0.021 & 0.001 & 0.001 & 15.4 \\
+BC$\to$PPO & 9.6 & 0.012 & 0.001 & 0.004 & 18.9 \\
+PPO + IDs (ablación) & 9.6 & 0.015 & 0.003 & 0.004 & 18.2 \\
+DQN-MLP (curso) & 10.9 & 0.099 & 0.030 & 0.012 & 9.4 \\
+Greedy (heurística) & 9.2 & 0.000 & 0.000 & 0.018 & -- \\
+Prior ARES (heurística) & 9.6 & 0.069 & 0.001 & 0.004 & -- \\
+Aleatorio & 12.7 & 0.212 & 0.060 & 0.029 & -- \\
+\bottomrule
+\end{tabular}

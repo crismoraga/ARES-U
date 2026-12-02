@@ -1,0 +1,14 @@
+\begin{tabular}{@{}cL{0.38\textwidth}L{0.43\textwidth}l@{}}
+\toprule
+ & Pregunta & Resultado (IC 95\%) & Exp. \\
+\midrule
+\textcolor{green!50!black}{$\checkmark$} & ¿Fusionar las propuestas no empeora a la mejor de ellas? & 15/21 generaciones & E5 \\
+\textcolor{red!70!black}{$\times$} & ¿La selección elige de verdad a los mejores? (medir la medición) & v1 (torneo, 200/par): 0.67; v2 (panel, $10^4$ pareados): 0.27 & E5-combate v2 \\
+\textcolor{green!50!black}{$\checkmark$} & ¿La base de conocimiento acumulada juego a juego (Rojo$\to\dots\to$Negro 2) acelera el siguiente? (solo píxeles) & 41 más rápidos / 20 más lentos de 70; razón 0.88; $p$=0.0038 & P-T1 \\
+\textcolor{green!50!black}{$\checkmark$} & ¿Y en los juegos de DS, no usados para diseñar el agente? & 21 más rápidos / 11 más lentos de 40; razón 0.97; $p$=0.038 & P-T1 \\
+\textcolor{red!70!black}{$\times$} & ¿Sirve fusionar lo aprendido en los otros 7 juegos por separado? & 39 más rápidos / 31 más lentos de 80; razón 1.00; $p$=0.49 & P-T1 \\
+\textcolor{green!50!black}{$\checkmark$} & ¿Una segunda vuelta por la saga, con todo lo aprendido, sigue siendo mejor que partir vacío? & 47 más rápidos / 25 más lentos de 80; razón 0.91; $p$=0.005 & P-T1 \\
+\textcolor{red!70!black}{$\times$} & ¿La segunda vuelta mejora sobre la primera (más experiencia, mejor)? & 31 más rápidos / 29 más lentos de 70; razón 1.00; $p$=0.88 & P-T1 \\
+\textcolor{red!70!black}{$\times$} & ¿Lo explorado en juegos anteriores lo hace explorar más en el siguiente? (solo píxeles) & 17 mejor / 33 peor de 55; razón 0.80; $p$=0.019 & P-T2 \\
+\bottomrule
+\end{tabular}

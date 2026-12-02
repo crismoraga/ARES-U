@@ -1,0 +1,13 @@
+\begin{tabular}{@{}cL{0.38\textwidth}L{0.43\textwidth}l@{}}
+\toprule
+ & Pregunta & Resultado (IC 95\%) & Exp. \\
+\midrule
+\textcolor{red!70!black}{$\times$} & ¿Combate mejor en un juego nuevo con lo aprendido en los anteriores? (solo píxeles) & 21 mejor / 14 peor de 90; $p$=0.31 & T3 \\
+\textcolor{red!70!black}{$\times$} & ¿Nuestro agente combate mejor que PPO (CNN entrenada en 5 juegos)? & 7 mejor / 52 peor de 90; $p$=1.4e-09 & T3 \\
+\textcolor{red!70!black}{$\times$} & ¿Nuestro agente combate mejor que la heurística \emph{siempre A}? & 18 mejor / 48 peor de 90; $p$=0.00029 & T3 \\
+\textcolor{green!50!black}{$\checkmark$} & ¿Entrenar la red para combatir (PPO desde píxeles) mejora en los puntos de entrenamiento? & 37 mejor / 8 peor de 60; $p$=1.5e-05 & T3 \\
+\textcolor{red!70!black}{$\times$} & ¿Y en puntos de juegos no usados en ese entrenamiento (Esmeralda, Platino, Negro)? & 7 mejor / 13 peor de 30; $p$=0.26 & T3 \\
+\textcolor{red!70!black}{$\times$} & ¿Una 2.ª ronda (recompensa auditada, + Esmeralda) generaliza a la DS no vista (Platino, Negro)? & 2 mejor / 10 peor de 20; $p$=0.039 & T3 \\
+\textcolor{red!70!black}{$\times$} & ¿Termina el juego? & 0 (no se persigue la historia) & -- \\
+\bottomrule
+\end{tabular}

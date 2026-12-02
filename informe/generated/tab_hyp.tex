@@ -1,0 +1,14 @@
+\begin{tabular}{llcccc}
+\toprule
+H & Contraste & Split & $\Delta$ & IC 95\% & $p_{\mathrm{Holm}}$ \\
+\midrule
+H1 & PPO-Transformer $-$ 0.5 & Gen2$^\ast$ & +0.036 & [+0.015, +0.057] & 0.003 \\
+H1 & PPO-Transformer $-$ 0.5 & Gen3$^\ast$ & +0.036 & [+0.016, +0.056] & 0.003 \\
+H2 & PPO-Transformer $-$ PPO + IDs (ablación) & Gen2$^\ast$ & +0.011 & [+0.001, +0.022] & 0.157 \\
+H2 & PPO-Transformer $-$ PPO + IDs (ablación) & Gen3$^\ast$ & +0.008 & [-0.004, +0.020] & 0.663 \\
+H3 & PPO-Transformer $-$ DQN-MLP (curso) & Gen2$^\ast$ & +0.043 & [+0.024, +0.063] & 7.0e-04 \\
+H3 & PPO-Transformer $-$ DQN-MLP (curso) & Gen3$^\ast$ & +0.059 & [+0.039, +0.079] & 4.0e-04 \\
+H4 & BC$\to$PPO $-$ PPO-Transformer & Gen2$^\ast$ & +0.001 & [-0.012, +0.015] & 1.000 \\
+H4 & BC$\to$PPO $-$ PPO-Transformer & Gen3$^\ast$ & -0.002 & [-0.014, +0.009] & 1.000 \\
+\bottomrule
+\end{tabular}
