@@ -9,7 +9,6 @@
 [Informe (IEEE, 5 págs.)](entregables/ARES-U_informe.pdf) ·
 [Presentación](entregables/ARES-U_presentacion.pdf) ·
 [Cómo reproducir](docs/REPRODUCIR.md) ·
-[Pre-registro](docs/PREREGISTRO.md)
 
 </div>
 
@@ -57,9 +56,7 @@ flowchart LR
 | Transferir **con medida** importa | copiar todo: 63 % más lento; creencia acotada: 12 % más rápido |
 | La red **entrenada para combatir** desde la pantalla es la mejor técnica | Elo más alto del benchmark; gana el rival de Rojo 6 de 10 veces, donde ninguna otra técnica ganó |
 
-Todas las hipótesis y métricas se fijaron antes de correr ([pre-registro](docs/PREREGISTRO.md)). El informe incluye
-también los resultados que **no** se cumplieron (transferencia ingenua, exploración heredada, población evolutiva) y
-su análisis.
+El informe incluye también los resultados que **no** se cumplieron (transferencia ingenua, exploración heredada, población evolutiva) y su análisis.
 
 ## Estructura
 
@@ -71,7 +68,7 @@ ares_u/            agente y experimentos
   gal/             capa común de emuladores (mGBA, DeSmuME)
 core/              motor de combate (simulador Gen 3) y puente con mGBA
 scripts/           experimentos, informes, figuras y videos de demostración
-tests/             270 tests (los que requieren ROMs se omiten automáticamente)
+tests/             270 tests
 informe/           fuentes LaTeX del informe (IEEEtran) y de la presentación
 docs/              protocolo, pre-registro, guía de reproducción, investigación
 entregables/       informe y presentación en PDF
@@ -92,10 +89,6 @@ pytest -q
 ```
 
 GPU opcional (AMD/Intel en Windows): `pip install -e .[directml]`.
-
-**ROMs.** No se distribuyen ROMs ni partidas guardadas. Usa tus propias copias obtenidas legalmente y apunta
-`ARES_ROM_DIR` a su carpeta; los nombres esperados están en `ares_u/gal/games.py`. Cada corrida guarda el sha256 de
-la ROM y su registro de botones, y se reproduce exactamente con `ares_u/pixel/record.py`.
 
 ## Reproducir
 
@@ -118,8 +111,7 @@ Detalle completo, tiempos y salidas en [docs/REPRODUCIR.md](docs/REPRODUCIR.md).
 
 Emulación con [mGBA](https://github.com/mgba-emu/mgba) y [DeSmuME](https://github.com/TASEmulators/desmume)
 (py-desmume). Símbolos y mapas de Gen 3 derivados de los proyectos de decompilación
-[pret](https://github.com/pret). Pokémon es marca de Nintendo, Game Freak y The Pokémon Company; este es un proyecto
-académico sin fines comerciales.
+[pret](https://github.com/pret). 
 
 ## Licencia
 
