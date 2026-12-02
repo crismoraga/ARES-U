@@ -1,0 +1,118 @@
+{
+ "tiles": {
+  "per_game": {
+   "cristal": {
+    "n": 10,
+    "own": 25.0,
+    "chain": 25.5,
+    "better": 5,
+    "worse": 4
+   },
+   "firered": {
+    "n": 10,
+    "own": 23.5,
+    "chain": 25.5,
+    "better": 4,
+    "worse": 6
+   },
+   "emerald": {
+    "n": 8,
+    "own": 53.0,
+    "chain": 48.0,
+    "better": 3,
+    "worse": 5
+   },
+   "platino": {
+    "n": 2,
+    "own": 58.0,
+    "chain": 75.5,
+    "better": 1,
+    "worse": 1
+   },
+   "heartgold": {
+    "n": 10,
+    "own": 36.5,
+    "chain": 42.0,
+    "better": 7,
+    "worse": 3
+   },
+   "negro": {
+    "n": 8,
+    "own": 3.0,
+    "chain": 3.0,
+    "better": 3,
+    "worse": 1
+   },
+   "negro2": {
+    "n": 7,
+    "own": 19.0,
+    "chain": 14.0,
+    "better": 2,
+    "worse": 4
+   }
+  },
+  "pairs": 55,
+  "better": 25,
+  "worse": 24,
+  "median_ratio": 1.0,
+  "wilcoxon_p": 0.9722259775603073
+ },
+ "maps": {
+  "per_game": {
+   "cristal": {
+    "n": 10,
+    "own": 2.0,
+    "chain": 2.0,
+    "better": 2,
+    "worse": 3
+   },
+   "firered": {
+    "n": 10,
+    "own": 1.0,
+    "chain": 1.0,
+    "better": 0,
+    "worse": 1
+   },
+   "emerald": {
+    "n": 8,
+    "own": 4.0,
+    "chain": 4.0,
+    "better": 2,
+    "worse": 1
+   },
+   "platino": {
+    "n": 2,
+    "own": 1.5,
+    "chain": 2.0,
+    "better": 1,
+    "worse": 0
+   },
+   "heartgold": {
+    "n": 10,
+    "own": 1.0,
+    "chain": 1.5,
+    "better": 2,
+    "worse": 2
+   },
+   "negro": {
+    "n": 8,
+    "own": 1.0,
+    "chain": 1.0,
+    "better": 0,
+    "worse": 0
+   },
+   "negro2": {
+    "n": 7,
+    "own": 1.0,
+    "chain": 1.0,
+    "better": 0,
+    "worse": 0
+   }
+  },
+  "pairs": 55,
+  "better": 7,
+  "worse": 7,
+  "median_ratio": 1.0,
+  "wilcoxon_p": 0.8744914656251228
+ }
+}

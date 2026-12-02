@@ -1,0 +1,333 @@
+{
+ "cp_b": {
+  "rojo_B": {
+   "random": {
+    "won": 0,
+    "n": 10,
+    "median_s": null
+   },
+   "mash_a": {
+    "won": 0,
+    "n": 10,
+    "median_s": null
+   },
+   "ppo": {
+    "won": 0,
+    "n": 10,
+    "median_s": null
+   },
+   "empty": {
+    "won": 0,
+    "n": 10,
+    "median_s": null
+   },
+   "chain": {
+    "won": 0,
+    "n": 10,
+    "median_s": null
+   }
+  },
+  "cristal_B": {
+   "random": {
+    "won": 0,
+    "n": 10,
+    "median_s": null
+   },
+   "mash_a": {
+    "won": 0,
+    "n": 10,
+    "median_s": null
+   },
+   "ppo": {
+    "won": 2,
+    "n": 10,
+    "median_s": 258.2
+   },
+   "empty": {
+    "won": 1,
+    "n": 10,
+    "median_s": 101.2
+   },
+   "chain": {
+    "won": 3,
+    "n": 10,
+    "median_s": 134.46666666666667
+   }
+  },
+  "firered_B": {
+   "random": {
+    "won": 0,
+    "n": 10,
+    "median_s": null
+   },
+   "mash_a": {
+    "won": 10,
+    "n": 10,
+    "median_s": 42.266666666666666
+   },
+   "ppo": {
+    "won": 5,
+    "n": 10,
+    "median_s": 260.4
+   },
+   "empty": {
+    "won": 6,
+    "n": 10,
+    "median_s": 285.6333333333333
+   },
+   "chain": {
+    "won": 5,
+    "n": 10,
+    "median_s": 373.3
+   }
+  },
+  "negro_B": {
+   "random": {
+    "won": 3,
+    "n": 10,
+    "median_s": 209.5
+   },
+   "mash_a": {
+    "won": 10,
+    "n": 10,
+    "median_s": 38.6
+   },
+   "ppo": {
+    "won": 2,
+    "n": 10,
+    "median_s": 134.2
+   },
+   "empty": {
+    "won": 1,
+    "n": 10,
+    "median_s": 213.53333333333333
+   },
+   "chain": {
+    "won": 0,
+    "n": 10,
+    "median_s": null
+   }
+  }
+ },
+ "cp_a": {
+  "rojo_A": {
+   "random": {
+    "survived": 4.1,
+    "captures": 0.2,
+    "blackouts": 0,
+    "n": 10
+   },
+   "mash_a": {
+    "survived": 14.2,
+    "captures": 0.0,
+    "blackouts": 0,
+    "n": 10
+   },
+   "ppo": {
+    "survived": 7.6,
+    "captures": 0.2,
+    "blackouts": 0,
+    "n": 10
+   },
+   "empty": {
+    "survived": 3.5,
+    "captures": 0.1,
+    "blackouts": 0,
+    "n": 10
+   },
+   "chain": {
+    "survived": 3.5,
+    "captures": 0.1,
+    "blackouts": 0,
+    "n": 10
+   }
+  },
+  "cristal_A": {
+   "random": {
+    "survived": 3.3,
+    "captures": 0.0,
+    "blackouts": 0,
+    "n": 10
+   },
+   "mash_a": {
+    "survived": 13.0,
+    "captures": 0.0,
+    "blackouts": 0,
+    "n": 10
+   },
+   "ppo": {
+    "survived": 6.6,
+    "captures": 0.2,
+    "blackouts": 0,
+    "n": 10
+   },
+   "empty": {
+    "survived": 4.8,
+    "captures": 0.0,
+    "blackouts": 0,
+    "n": 10
+   },
+   "chain": {
+    "survived": 4.1,
+    "captures": 0.0,
+    "blackouts": 0,
+    "n": 10
+   }
+  },
+  "firered_A": {
+   "random": {
+    "survived": 2.3,
+    "captures": 0.0,
+    "blackouts": 0,
+    "n": 10
+   },
+   "mash_a": {
+    "survived": 1.0,
+    "captures": 0.0,
+    "blackouts": 0,
+    "n": 10
+   },
+   "ppo": {
+    "survived": 6.1,
+    "captures": 0.0,
+    "blackouts": 0,
+    "n": 10
+   },
+   "empty": {
+    "survived": 3.1,
+    "captures": 0.0,
+    "blackouts": 0,
+    "n": 10
+   },
+   "chain": {
+    "survived": 2.0,
+    "captures": 0.0,
+    "blackouts": 0,
+    "n": 10
+   }
+  },
+  "emerald_A": {
+   "random": {
+    "survived": 4.8,
+    "captures": 0.0,
+    "blackouts": 0,
+    "n": 10
+   },
+   "mash_a": {
+    "survived": 3.7,
+    "captures": 0.0,
+    "blackouts": 0,
+    "n": 10
+   },
+   "ppo": {
+    "survived": 6.1,
+    "captures": 0.0,
+    "blackouts": 0,
+    "n": 10
+   },
+   "empty": {
+    "survived": 2.7,
+    "captures": 0.0,
+    "blackouts": 0,
+    "n": 10
+   },
+   "chain": {
+    "survived": 2.7,
+    "captures": 0.0,
+    "blackouts": 0,
+    "n": 10
+   }
+  },
+  "platino_A": {
+   "random": {
+    "survived": 7.5,
+    "captures": 0.0,
+    "blackouts": 0,
+    "n": 10
+   },
+   "mash_a": {
+    "survived": 1.0,
+    "captures": 0.0,
+    "blackouts": 0,
+    "n": 10
+   },
+   "ppo": {
+    "survived": 9.1,
+    "captures": 0.0,
+    "blackouts": 0,
+    "n": 10
+   },
+   "empty": {
+    "survived": 1.7,
+    "captures": 0.0,
+    "blackouts": 0,
+    "n": 10
+   },
+   "chain": {
+    "survived": 2.0,
+    "captures": 0.0,
+    "blackouts": 0,
+    "n": 10
+   }
+  }
+ },
+ "random|mash_a": {
+  "n": 90,
+  "better": 44,
+  "worse": 24,
+  "p": 0.02052693371370707
+ },
+ "random|ppo": {
+  "n": 90,
+  "better": 48,
+  "worse": 13,
+  "p": 7.665168380445453e-06
+ },
+ "random|empty": {
+  "n": 90,
+  "better": 26,
+  "worse": 26,
+  "p": 1.0
+ },
+ "mash_a|empty": {
+  "n": 90,
+  "better": 20,
+  "worse": 44,
+  "p": 0.0036899642765400487
+ },
+ "ppo|empty": {
+  "n": 90,
+  "better": 9,
+  "worse": 49,
+  "p": 8.959402428981857e-08
+ },
+ "empty|chain": {
+  "n": 90,
+  "better": 18,
+  "worse": 27,
+  "p": 0.23269319190831084
+ },
+ "ppo|chain": {
+  "n": 90,
+  "better": 7,
+  "worse": 53,
+  "p": 7.671918274276823e-10
+ },
+ "mash_a|chain": {
+  "n": 90,
+  "better": 20,
+  "worse": 45,
+  "p": 0.0026263768106840374
+ },
+ "elo": {
+  "random": 1476.819035408281,
+  "mash_a": 1572.057761716567,
+  "ppo": 1576.1518301845092,
+  "empty": 1444.9468752828936,
+  "chain": 1430.0244974077482
+ },
+ "gauge_agreement": [
+  44,
+  92
+ ]
+}

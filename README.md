@@ -9,6 +9,7 @@
 [Informe (IEEE, 5 págs.)](entregables/ARES-U_informe.pdf) ·
 [Presentación](entregables/ARES-U_presentacion.pdf) ·
 [Cómo reproducir](docs/REPRODUCIR.md) ·
+[**Cómo ejecutar**](EJECUTAR.md)
 
 </div>
 
@@ -69,12 +70,26 @@ ares_u/            agente y experimentos
 core/              motor de combate (simulador Gen 3) y puente con mGBA
 scripts/           experimentos, informes, figuras y videos de demostración
 tests/             270 tests
+resultados/        resúmenes y tablas por partida de cada experimento
 informe/           fuentes LaTeX del informe (IEEEtran) y de la presentación
 docs/              protocolo, pre-registro, guía de reproducción, investigación
 entregables/       informe y presentación en PDF
 ```
 
-## Instalación
+## Ejecutar (guía rápida)
+
+En Windows, con **Python 3.12** y tus propias ROMs en la carpeta que contiene a `ARES-U`:
+
+1. Doble clic en **`setup.bat`**: instala todo y ejecuta `scripts/verificar.py`, que revisa el entorno, identifica
+   las ROMs por su sha256 y **repite un resultado del informe** (el agente llega al mundo de Pokémon Rojo en el
+   fotograma 7.850, el mismo registrado).
+2. **`DEMO_PIXEL.bat`**: el agente jugando en vivo, con y sin experiencia previa.
+3. **[`resultados/`](resultados/)**: resúmenes y tablas por partida de todos los experimentos.
+
+Detalle paso a paso en **[EJECUTAR.md](EJECUTAR.md)**. Los binarios del emulador (mGBA) vienen precompilados
+([native/BINARIOS.md](native/BINARIOS.md)).
+
+## Instalación desde el código fuente (opcional)
 
 Requisitos: Windows o Linux, Python 3.12, CMake y un compilador C (MinGW en Windows).
 

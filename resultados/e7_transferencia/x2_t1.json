@@ -1,0 +1,736 @@
+{
+ "loo": {
+  "per_game": {
+   "rojo": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 7584.0,
+     "q1": 6674.0,
+     "q3": 8398.0
+    },
+    "treat": {
+     "n": 10,
+     "median": 7512.0,
+     "q1": 6719.5,
+     "q3": 8619.0
+    },
+    "base_success": 10,
+    "treat_success": 10,
+    "base_wasted": 0.24400715563506262,
+    "treat_wasted": 0.22390109890109888,
+    "mw_p": 0.9698499769931556,
+    "effect": 0.020000000000000018,
+    "faster_seeds": 5,
+    "holm_p": 1.0
+   },
+   "cristal": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 11596.0,
+     "q1": 11170.5,
+     "q3": 12522.5
+    },
+    "treat": {
+     "n": 10,
+     "median": 9725.0,
+     "q1": 7820.0,
+     "q3": 13772.5
+    },
+    "base_success": 10,
+    "treat_success": 10,
+    "base_wasted": 0.26944345696567523,
+    "treat_wasted": 0.2632713636585723,
+    "mw_p": 0.3447042220069576,
+    "effect": -0.26,
+    "faster_seeds": 6,
+    "holm_p": 1.0
+   },
+   "firered": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 28340.0,
+     "q1": 17537.5,
+     "q3": 36634.5
+    },
+    "treat": {
+     "n": 10,
+     "median": 23595.0,
+     "q1": 17619.5,
+     "q3": 43995.5
+    },
+    "base_success": 10,
+    "treat_success": 9,
+    "base_wasted": 0.23153371065815137,
+    "treat_wasted": 0.2170990689402657,
+    "mw_p": 0.9698499769931556,
+    "effect": 0.020000000000000018,
+    "faster_seeds": 5,
+    "holm_p": 1.0
+   },
+   "emerald": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 31719.0,
+     "q1": 24107.5,
+     "q3": 54036.0
+    },
+    "treat": {
+     "n": 10,
+     "median": 39076.0,
+     "q1": 28809.0,
+     "q3": 57943.75
+    },
+    "base_success": 8,
+    "treat_success": 7,
+    "base_wasted": 0.2098822551228409,
+    "treat_wasted": 0.21061827956989249,
+    "mw_p": 0.6205363102440582,
+    "effect": 0.1399999999999999,
+    "faster_seeds": 5,
+    "holm_p": 1.0
+   },
+   "platino": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 40001.0,
+     "q1": 40001.0,
+     "q3": 40001.0
+    },
+    "treat": {
+     "n": 10,
+     "median": 40001.0,
+     "q1": 40001.0,
+     "q3": 40001.0
+    },
+    "base_success": 2,
+    "treat_success": 0,
+    "base_wasted": 0.2795839380745041,
+    "treat_wasted": 0.32828139072510065,
+    "mw_p": 0.16807831903497028,
+    "effect": 0.19999999999999996,
+    "faster_seeds": 0,
+    "holm_p": 1.0
+   },
+   "heartgold": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 13802.0,
+     "q1": 10335.0,
+     "q3": 19012.5
+    },
+    "treat": {
+     "n": 10,
+     "median": 9161.0,
+     "q1": 8685.5,
+     "q3": 16885.5
+    },
+    "base_success": 10,
+    "treat_success": 9,
+    "base_wasted": 0.21050097326093636,
+    "treat_wasted": 0.22857523657203785,
+    "mw_p": 0.27303633975118835,
+    "effect": -0.30000000000000004,
+    "faster_seeds": 8,
+    "holm_p": 1.0
+   },
+   "negro": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 23573.0,
+     "q1": 21648.0,
+     "q3": 35714.5
+    },
+    "treat": {
+     "n": 10,
+     "median": 24654.0,
+     "q1": 22327.5,
+     "q3": 28290.5
+    },
+    "base_success": 8,
+    "treat_success": 10,
+    "base_wasted": 0.21078037007240547,
+    "treat_wasted": 0.3019028884562115,
+    "mw_p": 1.0,
+    "effect": 0.0,
+    "faster_seeds": 6,
+    "holm_p": 1.0
+   },
+   "negro2": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 31761.0,
+     "q1": 22422.5,
+     "q3": 39205.75
+    },
+    "treat": {
+     "n": 10,
+     "median": 29954.0,
+     "q1": 24363.5,
+     "q3": 39205.25
+    },
+    "base_success": 7,
+    "treat_success": 7,
+    "base_wasted": 0.1327516403741449,
+    "treat_wasted": 0.17333333333333334,
+    "mw_p": 0.9389357050565416,
+    "effect": 0.030000000000000027,
+    "faster_seeds": 4,
+    "holm_p": 1.0
+   }
+  },
+  "overall": {
+   "pairs": 80,
+   "wilcoxon_p": 0.491684892874225,
+   "median_ratio": 1.0,
+   "faster": 39,
+   "slower": 31
+  }
+ },
+ "chain": {
+  "per_game": {
+   "cristal": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 11596.0,
+     "q1": 11170.5,
+     "q3": 12522.5
+    },
+    "treat": {
+     "n": 10,
+     "median": 11137.0,
+     "q1": 9350.0,
+     "q3": 12445.0
+    },
+    "base_success": 10,
+    "treat_success": 10,
+    "base_wasted": 0.26944345696567523,
+    "treat_wasted": 0.28989027164458714,
+    "mw_p": 0.5205228832757727,
+    "effect": -0.18000000000000005,
+    "faster_seeds": 6,
+    "holm_p": 1.0
+   },
+   "firered": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 28340.0,
+     "q1": 17537.5,
+     "q3": 36634.5
+    },
+    "treat": {
+     "n": 10,
+     "median": 22838.0,
+     "q1": 20044.5,
+     "q3": 25145.5
+    },
+    "base_success": 10,
+    "treat_success": 10,
+    "base_wasted": 0.23153371065815137,
+    "treat_wasted": 0.22237229655810822,
+    "mw_p": 0.3074894566186813,
+    "effect": -0.28,
+    "faster_seeds": 7,
+    "holm_p": 1.0
+   },
+   "emerald": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 31719.0,
+     "q1": 24107.5,
+     "q3": 54036.0
+    },
+    "treat": {
+     "n": 10,
+     "median": 17933.0,
+     "q1": 15425.5,
+     "q3": 38800.0
+    },
+    "base_success": 8,
+    "treat_success": 8,
+    "base_wasted": 0.2098822551228409,
+    "treat_wasted": 0.229020979020979,
+    "mw_p": 0.16039158454234503,
+    "effect": -0.38,
+    "faster_seeds": 7,
+    "holm_p": 0.9623495072540702
+   },
+   "platino": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 40001.0,
+     "q1": 40001.0,
+     "q3": 40001.0
+    },
+    "treat": {
+     "n": 10,
+     "median": 40001.0,
+     "q1": 40001.0,
+     "q3": 40001.0
+    },
+    "base_success": 2,
+    "treat_success": 0,
+    "base_wasted": 0.2795839380745041,
+    "treat_wasted": 0.27889603802567897,
+    "mw_p": 0.16807831903497028,
+    "effect": 0.19999999999999996,
+    "faster_seeds": 0,
+    "holm_p": 0.9623495072540702
+   },
+   "heartgold": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 13802.0,
+     "q1": 10335.0,
+     "q3": 19012.5
+    },
+    "treat": {
+     "n": 10,
+     "median": 9690.0,
+     "q1": 9157.0,
+     "q3": 14335.5
+    },
+    "base_success": 10,
+    "treat_success": 10,
+    "base_wasted": 0.21050097326093636,
+    "treat_wasted": 0.21523972602739727,
+    "mw_p": 0.27303633975118835,
+    "effect": -0.30000000000000004,
+    "faster_seeds": 6,
+    "holm_p": 1.0
+   },
+   "negro": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 23573.0,
+     "q1": 21648.0,
+     "q3": 35714.5
+    },
+    "treat": {
+     "n": 10,
+     "median": 18513.0,
+     "q1": 17355.5,
+     "q3": 21353.5
+    },
+    "base_success": 8,
+    "treat_success": 10,
+    "base_wasted": 0.21078037007240547,
+    "treat_wasted": 0.2692193968066233,
+    "mw_p": 0.007262595901896159,
+    "effect": -0.72,
+    "faster_seeds": 9,
+    "holm_p": 0.05083817131327311
+   },
+   "negro2": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 31761.0,
+     "q1": 22422.5,
+     "q3": 39205.75
+    },
+    "treat": {
+     "n": 10,
+     "median": 29784.0,
+     "q1": 20490.5,
+     "q3": 33001.0
+    },
+    "base_success": 7,
+    "treat_success": 10,
+    "base_wasted": 0.1327516403741449,
+    "treat_wasted": 0.16349524085150172,
+    "mw_p": 0.47200855766610705,
+    "effect": -0.19999999999999996,
+    "faster_seeds": 6,
+    "holm_p": 1.0
+   }
+  },
+  "overall": {
+   "pairs": 70,
+   "wilcoxon_p": 0.003839360055432904,
+   "median_ratio": 0.8831923132080883,
+   "faster": 41,
+   "slower": 20
+  }
+ },
+ "lap2": {
+  "per_game": {
+   "rojo": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 7584.0,
+     "q1": 6674.0,
+     "q3": 8398.0
+    },
+    "treat": {
+     "n": 10,
+     "median": 7048.0,
+     "q1": 6529.5,
+     "q3": 7389.0
+    },
+    "base_success": 10,
+    "treat_success": 10,
+    "base_wasted": 0.24400715563506262,
+    "treat_wasted": 0.19403419262441818,
+    "mw_p": 0.3447042220069576,
+    "effect": -0.26,
+    "faster_seeds": 6,
+    "holm_p": 1.0
+   },
+   "cristal": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 11596.0,
+     "q1": 11170.5,
+     "q3": 12522.5
+    },
+    "treat": {
+     "n": 10,
+     "median": 8186.0,
+     "q1": 7627.5,
+     "q3": 9632.0
+    },
+    "base_success": 10,
+    "treat_success": 10,
+    "base_wasted": 0.26944345696567523,
+    "treat_wasted": 0.2662149954832882,
+    "mw_p": 0.0010079762403767444,
+    "effect": -0.88,
+    "faster_seeds": 10,
+    "holm_p": 0.008063809923013955
+   },
+   "firered": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 28340.0,
+     "q1": 17537.5,
+     "q3": 36634.5
+    },
+    "treat": {
+     "n": 10,
+     "median": 20975.0,
+     "q1": 15328.0,
+     "q3": 28579.0
+    },
+    "base_success": 10,
+    "treat_success": 10,
+    "base_wasted": 0.23153371065815137,
+    "treat_wasted": 0.2622255429840999,
+    "mw_p": 0.3846730627355087,
+    "effect": -0.24,
+    "faster_seeds": 7,
+    "holm_p": 1.0
+   },
+   "emerald": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 31719.0,
+     "q1": 24107.5,
+     "q3": 54036.0
+    },
+    "treat": {
+     "n": 10,
+     "median": 31766.0,
+     "q1": 23940.5,
+     "q3": 38847.5
+    },
+    "base_success": 8,
+    "treat_success": 8,
+    "base_wasted": 0.2098822551228409,
+    "treat_wasted": 0.23765957930125847,
+    "mw_p": 0.8495467852012831,
+    "effect": -0.06000000000000005,
+    "faster_seeds": 5,
+    "holm_p": 1.0
+   },
+   "platino": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 40001.0,
+     "q1": 40001.0,
+     "q3": 40001.0
+    },
+    "treat": {
+     "n": 10,
+     "median": 40001.0,
+     "q1": 40001.0,
+     "q3": 40001.0
+    },
+    "base_success": 2,
+    "treat_success": 0,
+    "base_wasted": 0.2795839380745041,
+    "treat_wasted": 0.34436983659060305,
+    "mw_p": 0.16807831903497028,
+    "effect": 0.19999999999999996,
+    "faster_seeds": 0,
+    "holm_p": 1.0
+   },
+   "heartgold": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 13802.0,
+     "q1": 10335.0,
+     "q3": 19012.5
+    },
+    "treat": {
+     "n": 10,
+     "median": 12278.0,
+     "q1": 8851.0,
+     "q3": 14034.0
+    },
+    "base_success": 10,
+    "treat_success": 10,
+    "base_wasted": 0.21050097326093636,
+    "treat_wasted": 0.21075955634779164,
+    "mw_p": 0.16197241048012612,
+    "effect": -0.38,
+    "faster_seeds": 6,
+    "holm_p": 1.0
+   },
+   "negro": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 23573.0,
+     "q1": 21648.0,
+     "q3": 35714.5
+    },
+    "treat": {
+     "n": 10,
+     "median": 20925.0,
+     "q1": 17970.0,
+     "q3": 25817.0
+    },
+    "base_success": 8,
+    "treat_success": 10,
+    "base_wasted": 0.21078037007240547,
+    "treat_wasted": 0.2871949839286523,
+    "mw_p": 0.24114462621608423,
+    "effect": -0.31999999999999995,
+    "faster_seeds": 6,
+    "holm_p": 1.0
+   },
+   "negro2": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 31761.0,
+     "q1": 22422.5,
+     "q3": 39205.75
+    },
+    "treat": {
+     "n": 10,
+     "median": 27350.0,
+     "q1": 22105.5,
+     "q3": 29960.5
+    },
+    "base_success": 7,
+    "treat_success": 10,
+    "base_wasted": 0.1327516403741449,
+    "treat_wasted": 0.16750500918350308,
+    "mw_p": 0.21160560249578764,
+    "effect": -0.33999999999999997,
+    "faster_seeds": 7,
+    "holm_p": 1.0
+   }
+  },
+  "overall": {
+   "pairs": 80,
+   "wilcoxon_p": 0.0050184554921728205,
+   "median_ratio": 0.9138801261829653,
+   "faster": 47,
+   "slower": 25
+  }
+ },
+ "lap2_vs_chain": {
+  "per_game": {
+   "cristal": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 11137.0,
+     "q1": 9350.0,
+     "q3": 12445.0
+    },
+    "treat": {
+     "n": 10,
+     "median": 8186.0,
+     "q1": 7627.5,
+     "q3": 9632.0
+    },
+    "base_success": 10,
+    "treat_success": 10,
+    "base_wasted": 0.28989027164458714,
+    "treat_wasted": 0.2662149954832882,
+    "mw_p": 0.0211339281291611,
+    "effect": -0.62,
+    "faster_seeds": 8,
+    "holm_p": 0.12680356877496662
+   },
+   "firered": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 22838.0,
+     "q1": 20044.5,
+     "q3": 25145.5
+    },
+    "treat": {
+     "n": 10,
+     "median": 20975.0,
+     "q1": 15328.0,
+     "q3": 28579.0
+    },
+    "base_success": 10,
+    "treat_success": 10,
+    "base_wasted": 0.22237229655810822,
+    "treat_wasted": 0.2622255429840999,
+    "mw_p": 0.7913367801006604,
+    "effect": -0.07999999999999996,
+    "faster_seeds": 6,
+    "holm_p": 1.0
+   },
+   "emerald": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 17933.0,
+     "q1": 15425.5,
+     "q3": 38800.0
+    },
+    "treat": {
+     "n": 10,
+     "median": 31766.0,
+     "q1": 23940.5,
+     "q3": 38847.5
+    },
+    "base_success": 8,
+    "treat_success": 8,
+    "base_wasted": 0.229020979020979,
+    "treat_wasted": 0.23765957930125847,
+    "mw_p": 0.23954704214502698,
+    "effect": 0.32000000000000006,
+    "faster_seeds": 2,
+    "holm_p": 1.0
+   },
+   "platino": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 40001.0,
+     "q1": 40001.0,
+     "q3": 40001.0
+    },
+    "treat": {
+     "n": 10,
+     "median": 40001.0,
+     "q1": 40001.0,
+     "q3": 40001.0
+    },
+    "base_success": 0,
+    "treat_success": 0,
+    "base_wasted": 0.27889603802567897,
+    "treat_wasted": 0.34436983659060305,
+    "mw_p": NaN,
+    "effect": NaN,
+    "faster_seeds": 0,
+    "holm_p": NaN
+   },
+   "heartgold": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 9690.0,
+     "q1": 9157.0,
+     "q3": 14335.5
+    },
+    "treat": {
+     "n": 10,
+     "median": 12278.0,
+     "q1": 8851.0,
+     "q3": 14034.0
+    },
+    "base_success": 10,
+    "treat_success": 10,
+    "base_wasted": 0.21523972602739727,
+    "treat_wasted": 0.21075955634779164,
+    "mw_p": 0.9698499769931556,
+    "effect": 0.020000000000000018,
+    "faster_seeds": 5,
+    "holm_p": 1.0
+   },
+   "negro": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 18513.0,
+     "q1": 17355.5,
+     "q3": 21353.5
+    },
+    "treat": {
+     "n": 10,
+     "median": 20925.0,
+     "q1": 17970.0,
+     "q3": 25817.0
+    },
+    "base_success": 10,
+    "treat_success": 10,
+    "base_wasted": 0.2692193968066233,
+    "treat_wasted": 0.2871949839286523,
+    "mw_p": 0.21229383619233155,
+    "effect": 0.3400000000000001,
+    "faster_seeds": 3,
+    "holm_p": 1.0
+   },
+   "negro2": {
+    "n": 10,
+    "base": {
+     "n": 10,
+     "median": 29784.0,
+     "q1": 20490.5,
+     "q3": 33001.0
+    },
+    "treat": {
+     "n": 10,
+     "median": 27350.0,
+     "q1": 22105.5,
+     "q3": 29960.5
+    },
+    "base_success": 10,
+    "treat_success": 10,
+    "base_wasted": 0.16349524085150172,
+    "treat_wasted": 0.16750500918350308,
+    "mw_p": 0.47267559351158717,
+    "effect": -0.19999999999999996,
+    "faster_seeds": 7,
+    "holm_p": 1.0
+   }
+  },
+  "overall": {
+   "pairs": 70,
+   "wilcoxon_p": 0.8829488560906199,
+   "median_ratio": 1.0,
+   "faster": 31,
+   "slower": 29
+  }
+ }
+}
